@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your QR Code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="result-page">
+
+<div class="container">
+
+  <button class="back-btn" onclick="goBack()">← Go Back to start new</button>
+
+  <div class="card qr-card">
+    <canvas id="qrCanvas"></canvas>
+  </div>
+
+  <button class="generate-btn" onclick="downloadQR()">Download QR</button>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator/qrcode.js"></script>
+<script src="result.js"></script>
+</body>
+</html>

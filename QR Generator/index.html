@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+<div class="container">
+
+  <h1 class="title">QR Code Generator</h1>
+
+  <div class="card">
+    <div class="input-wrapper">
+      <textarea id="qrText" placeholder="Text / Link or URL"></textarea>
+    </div>
+  </div>
+
+  <div class="color-section">
+    <span>Choose Background Color</span>
+    <input type="color" id="colorPicker" value="#ffffff">
+  </div>
+
+  <button class="generate-btn" onclick="createAndRedirect()">
+    Generate QR
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

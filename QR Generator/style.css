@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #183451, #9cbde8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 🌙 Toggle */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Container */
+.container {
+  width: 95%;
+  max-width: 500px;
+  text-align: center;
+}
+
+/* Title (default – violet glow) */
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #000;
+  text-shadow: 
+    0 0 12px rgba(180, 72, 192, 0.6),
+    0 0 25px rgba(171, 89, 186, 0.5);
+}
+
+/* Card */
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+/* Input */
+.input-wrapper {
+  position: relative;
+  border-radius: 15px;
+  border: 2px solid #e1e1e1;
+  padding: 12px;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 16px;
+  padding: 15px;
+  padding-bottom: 60px;
+}
+
+
+
+/* Background color section */
+.color-section {
+  margin: 15px 0;
+  background: white;
+  padding: 18px 22px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Generate button (default – blue) */
+.generate-btn {
+  width: 100%;
+  padding: 18px;
+  margin-top: 18px;
+  border-radius: 35px;
+  border: none;
+  background: linear-gradient(to right, #183451, #9cbde8);
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Result page card */
+.qr-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qr-card canvas {
+  display: block;
+  margin: auto;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+/* ============================= */
+/* 🌑 DARK MODE – FIRST PAGE */
+/* ============================= */
+
+body.dark {
+  background: linear-gradient(135deg, #454444, #dddfdc);
+}
+
+/* Title → yellow glow */
+body.dark .title {
+  text-shadow:
+    0 0 12px rgba(255, 214, 55, 0.8),
+    0 0 28px rgba(255, 214, 55, 0.6);
+}
+
+/* Choose Image → yellow border */
+body.dark .sticker-btn {
+  border: 2px solid #f3da3a;
+}
+
+/* Generate QR → yellow button */
+body.dark .generate-btn {
+  background: #f3da3a;
+  color: #000;
+}
+
+/* ============================= */
+/* 📄 RESULT PAGE ONLY */
+/* ============================= */
+
+/* Grey background */
+body.result-page {
+  background: #8f9aa3;
+}
+
+/* Download QR → yellow */
+body.result-page .generate-btn {
+  background: #f3da3a;
+  color: #000;
+}
